@@ -1,0 +1,48 @@
+# GPU SPECIFICATIONS TO ADD TO physics_engine.py
+# Copy these into GPU_PRESETS dictionary
+
+# Add these EXACT specifications for DeepBench GPUs:
+
+"GTX_1650": HardwareSpec(
+    name="GTX 1650", vendor="NVIDIA",
+    fp32_tflops=2.98, mem_bw=128, sm_count=14,
+    l2_cache=1, clock_speed=1.56, fp16_tflops=5.96,
+),
+
+"GTX_1080Ti": HardwareSpec(
+    name="GTX 1080 Ti", vendor="NVIDIA",
+    fp32_tflops=11.3, mem_bw=484, sm_count=28,
+    l2_cache=2.75, clock_speed=1.58, fp16_tflops=11.3,
+),
+
+"P100": HardwareSpec(
+    name="P100", vendor="NVIDIA",
+    fp32_tflops=9.3, mem_bw=732, sm_count=56,
+    l2_cache=4, clock_speed=1.33, fp16_tflops=18.7,
+),
+
+"Titan_Xp": HardwareSpec(
+    name="Titan Xp", vendor="NVIDIA",
+    fp32_tflops=12.1, mem_bw=547, sm_count=30,
+    l2_cache=3, clock_speed=1.58, fp16_tflops=12.1,
+),
+
+"M40": HardwareSpec(
+    name="M40", vendor="NVIDIA",
+    fp32_tflops=6.8, mem_bw=288, sm_count=24,
+    l2_cache=3, clock_speed=1.11, fp16_tflops=6.8,
+),
+
+"AMD_MI25": HardwareSpec(
+    name="AMD MI25", vendor="AMD",
+    fp32_tflops=12.3, mem_bw=484, sm_count=64,
+    l2_cache=4, clock_speed=1.5, fp16_tflops=24.6,
+),
+
+"AMD_Vega_FE": HardwareSpec(
+    name="Vega FE", vendor="AMD",
+    fp32_tflops=13.1, mem_bw=483, sm_count=64,
+    l2_cache=4, clock_speed=1.6, fp16_tflops=26.2,
+),
+
+# Note: V100_32GB already exists in your presets, keep it as is
